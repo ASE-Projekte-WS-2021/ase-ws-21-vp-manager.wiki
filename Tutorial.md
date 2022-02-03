@@ -9,7 +9,7 @@ Der zentrale Nutzen von REST-APIs für Entwickler zeigt sich vor allem dann, wen
 
 ## Swagger 
 
-![tuorial screenshot 1 (Petstroe example)](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/tut_img1.png)
+![Swagger.io Service](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/swagger.JPG)
 
 ### OpenAPI Spezifikation
 
@@ -34,6 +34,8 @@ Von Swagger.IO angeboten Plattform für API Workflows. Beinhaltett Online-Editor
 
 
 Swagger Hub Rest API Dokumentation Anleitung:
+
+![Tutorial Step 1 (Petstore example)](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/tut_img1.png)
 
 
 
