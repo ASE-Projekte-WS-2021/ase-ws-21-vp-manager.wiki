@@ -9,7 +9,7 @@ Der zentrale Nutzen von REST-APIs für Entwickler zeigt sich vor allem dann, wen
 
 ## Swagger 
 
-[img] (Bild von Präsi)
+![Swagger.io Service](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/swagger.JPG)
 
 ### OpenAPI Spezifikation
 
