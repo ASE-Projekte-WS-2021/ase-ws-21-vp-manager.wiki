@@ -4,7 +4,7 @@ ist eine von Smartbear ([https://swagger.io/tools/swaggerhub](https://swagger.io
 
 **1. Anmelden**
 
-Um SwaggerHub nutzen zu können wird ein Nutzerkonto benötigt. Nach erfolgreicher Registrierung/Anmeldung kann die Plattform für 14 Tage kostenlos genutzt werden.
+Um SwaggerHub nutzen zu können wird ein Nutzerkonto benötigt. Nach erfolgreicher Registrierung/Anmeldung kann die Plattform als Einzelperson kostenlos genutzt werden.
 
 **2. API neu Erstellen oder Importieren**
 
