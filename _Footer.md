@@ -28,3 +28,5 @@ Um Ihre API-Dokumentation mit RAML zu erstellen, können Sie Open-Source-Tools w
 
 # Open Source API Dokumentationswerkzeuge
 Es gibt je nachdem welchen Spezifikationen und Programmiersprachen man verwendet unterschiedliche Werkzeuge zum erstellen der Dokumentationen. Diese haben jedoch auch alle unterschiedliche Anforderungen an den Input der Definitionen, etc. RAML 2 HTML benötigt beispielsweise RAML Dateien und ist somit weniger für APIs geeignet die mit Hilfe von SwaggerHub oder SwaggerUI erstellt wurden. 
+
+![Vergleich Dokumentationswerkzeuge](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/API%20doc%20Tools.PNG?raw=true)
