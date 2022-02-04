@@ -28,3 +28,5 @@ Im rechten Teil des Bildschirms werden die API Anfragen dann automatisch dokumen
 **5. API veröffentlichen**
 
 Die Dokumentation einer API kann im Anschluss auf SwaggerHub veröffentlicht werden.
+
+![Veröffentlichen auf SwaggerHub](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/Publish%20on%20SwaggerHub.JPG)
