@@ -1,15 +1,25 @@
-REST API Spezifikation / Dokumentation am Beispiel von API zur Management einer Nutzerliste (Jeder Nutzer eigene ID) (evtl eigenes Beispiel verwenden)
+## SwaggerHub
 
+ist eine von Smartbear ([https://swagger.io/tools/swaggerhub](https://swagger.io/tools/swaggerhub)) angebote Plattform für API Workflows. Sie beinhaltet unter anderem einen Online-Editor für die Erstellung/Dokumentation von REST-APIs.
 
+**1. Anmelden**
 
-( 0) **SwaggerHub UI overview** )
+Um SwaggerHub nutzen zu können wird ein Nutzerkonto benötigt. Nach erfolgreicher Registrierung/Anmeldung kann die Plattform für 14 Tage kostenlos genutzt werden.
 
-1) **"import and document api" (screenshot")**
+**2. API neu Erstellen oder Importieren**
 
-2) **Describe Get Operation**
+![Create or Import API](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/Create_Import_API.JPG)
 
-3) **Define parameters in spec**
+Im Online-Editor besteht die Möglichkeit eine bestehende API zu importieren oder eine Neue zu erstellen.
 
-4) **Define respones for API call**
+**3. API anlegen**
 
-5) **publish API** (wenn nicht bereits erledigt)
+Bild
+
+Wenn eine neue REST-API erstellt wird, können die einzelnen API Anfragen im Editor spezifiziert werden. Dazu gehören die auszuführende Operation (GET, POST, ...), der genaue Pfad (bspw. /store/order) sowie mögliche Antworten auf die Anfrage (siehe im Bild ab Zeile 312).
+
+**4. API dokumentieren**
+
+Bild
+
+Im rechten Teil des Bildschirms werden die API Anfragen dann automatisch dokumentiert und können zudem auch gleich getestet werden.
