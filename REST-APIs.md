@@ -17,3 +17,5 @@ Der zentrale Nutzen von REST-APIs für Entwickler zeigt sich vor allem dann, wen
 ## OpenAPI Specification
 
 Die OpenAPI Spezifikation ist ein Standard zur Beschreibung von REST-konformen Programmierschnittstellen und begann als Teil des Softwareprojekts Swagger. Nachdem sie 2016 ein eigenständiges Projekt wurde, wird sie von der OpenAPI Initiative ([https://www.openapis.org](https://www.openapis.org)) gefördert. Die Initiative verfolgt die Vision, im Sinne einer vernetzten Welt ein offenes und herstellerneutrales Beschreibungsformat für API-Dienste bereitzustellen.
+
+![Swagger.io Service](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/swagger.JPG)
