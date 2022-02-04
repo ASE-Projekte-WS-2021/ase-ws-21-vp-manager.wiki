@@ -14,12 +14,17 @@ Im Online-Editor besteht die Möglichkeit eine bestehende API zu importieren ode
 
 **3. API anlegen**
 
-Bild
+![SwaggerHub Editor](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/SwaggerHubEditor.JPG)
 
 Wenn eine neue REST-API erstellt wird, können die einzelnen API Anfragen im Editor spezifiziert werden. Dazu gehören die auszuführende Operation (GET, POST, ...), der genaue Pfad (bspw. /store/order) sowie mögliche Antworten auf die Anfrage (siehe im Bild ab Zeile 312).
 
 **4. API dokumentieren**
 
-Bild
-
 Im rechten Teil des Bildschirms werden die API Anfragen dann automatisch dokumentiert und können zudem auch gleich getestet werden.
+
+![SwaggerHub Dokumentation1](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/SwaggerHubDoku1.JPG)
+![SwaggerHub Dokumentation2](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-vp-manager/blob/main/wiki_Images/SwaggerHubDoku2.JPG)
+
+**5. API veröffentlichen**
+
+Die Dokumentation einer API kann im Anschluss auf SwaggerHub veröffentlicht werden.
