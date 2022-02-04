@@ -19,7 +19,7 @@ RAML (RESTful API Modeling Language) unterstützt die Nutzer bei der Verwaltung 
 
 RAML basiert auf weit verbreiteten Standards wie YAML und JSON und erlaubt es den Nutzern die RAML-Datei in zahlreiche Tools zu importieren, um die API in der Programmiersprache ihrer Wahl zu generieren, sobald sie die API entworfen haben. 
 
-Um Ihre API-Dokumentation mit RAML zu erstellen, können Sie Open-Source-Tools wie die API-Konsole oder RAML 2 HTML auswählen. Die Dokumentation kann schnell und on-the-fly erstellt werden.
+Um Ihre API-Dokumentation mit RAML zu erstellen, können Sie Open-Source-Tools wie die API-Konsole oder RAML 2 HTML auswählen. Die Dokumentation kann schnell und ohne Probleme erstellt werden.
 
 ## RAML vs Open API
 
