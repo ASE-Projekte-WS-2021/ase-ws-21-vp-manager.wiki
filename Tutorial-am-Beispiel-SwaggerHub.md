@@ -1,5 +1,3 @@
-### Schritt für Schritt Anleitung:
-
 REST API Spezifikation / Dokumentation am Beispiel von API zur Management einer Nutzerliste (Jeder Nutzer eigene ID) (evtl eigenes Beispiel verwenden)
 
 
