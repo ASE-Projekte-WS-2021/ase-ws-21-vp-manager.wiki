@@ -13,3 +13,7 @@ Bei REST handelt es sich um eine Sammlung von Architekturbeschränkungen und nic
 REST-APIs ermöglichen im Zeitalter verschiedenster Nutzungsszenarien einen strukturierten Informationsaustausch. Unterschiedlichen Systeme und Endgeräte (Desktop-PCs, Smartphones, Tablets etc.) soll durch die REST-API eine gemeinsame Kommunikationsbasis bereitgestellt werden. So kann beispielsweise über eine Client-Anforderung eine Repräsentation des aktuellen Ressourcenstatus (HTTP Format: JSON, HTML etc.) eines Projektes an den Anforderer übertragen werden. Ein solcher HTTP Request besteht aus dem Endpoint und den jeweiligen Parametern.
 
 Der zentrale Nutzen von REST-APIs für Entwickler zeigt sich vor allem dann, wenn die Methoden auf Seiten des Anbieters gründlich dokumentiert werden.
+
+## OpenAPI Specification
+
+Die OpenAPI Spezifikation ist ein Standard zur Beschreibung von REST-konformen Programmierschnittstellen. Gefördert wird sie von der OpenAPI Initiative ([https://www.openapis.org](https://www.openapis.org)). Die Initiative verfolgt die Vision, im Sinne einer vernetzten Welt ein offenes und herstellerneutrales Beschreibungsformat für API-Dienste bereitzustellen. 
